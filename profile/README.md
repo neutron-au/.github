@@ -1,6 +1,4 @@
 <html><img src="https://commonsystems.com.au/view/neutron_logo_cropped.png" alt="Neutron logo", height="25"></html>
-<br/>
-<br/>
 
 # Neutron Australia
 
